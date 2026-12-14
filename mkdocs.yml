@@ -1,0 +1,72 @@
+site_name: Quant Help
+site_description: QuantAsylum audio measurement help
+use_directory_urls: false
+theme:
+  name: material
+  logo: assets/qa.svg
+  font: false
+  features:
+    - navigation.sections
+    - navigation.footer
+    - toc.integrate
+  palette:
+    - scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+nav:
+  - Home: index.md
+  - Getting started:
+      - Quick Start: quick-start.md
+      - Installation checks: guide/installing.md
+  - Menu and toolbar:
+      - Main menu: guide/menu.md
+      - Run Automated Tests: guide/tests.md
+      - Quick Setup: guide/quick.md
+      - Run and stop: guide/run.md
+      - Global Settings: guide/settings.md
+      - Master mute: guide/mute.md
+  - Signal controls:
+      - I/O Control: guide/io.md
+      - Averaging: guide/average.md
+      - Generators: guide/generators.md
+  - Sidebar:
+      - Status panel: guide/sidebar-status.md
+      - Graph Layout: guide/layout.md
+      - Trace Pool: guide/pool.md
+  - Graphs and readings:
+      - Measurement tiles: guide/tiles.md
+      - Graph controls: guide/graphs.md
+      - Time Domain: guide/time.md
+      - Harmonic Levels: guide/harmonics.md
+      - Spectrum: guide/spectrum.md
+  - System status:
+      - Status bar: guide/status.md
+  - Measurements:
+      - Reading dBV: measurements/dbv.md
+      - Setting a dBr reference: measurements/dbr.md
+  - Theory of Operation:
+      - Autoranging: theory/autoranging.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+plugins:
+  - search
+  - offline
+extra_css:
+  - assets/quant.css
+

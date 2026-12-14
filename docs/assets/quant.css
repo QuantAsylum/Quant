@@ -1,0 +1,30 @@
+[data-md-color-primary="red"] {
+  --md-primary-fg-color: #b51f2c;
+  --md-primary-fg-color--dark: #941523;
+}
+.md-header__button.md-logo img { width: auto; height: 1.45rem; }
+.md-typeset .grid.cards > ul > li { border-radius: .45rem; }
+.md-typeset .grid.cards strong { font-size: 1.08em; }
+.md-typeset table:not([class]) td { font-variant-numeric: tabular-nums; }
+
+/* Quant window tour. Use one full-resolution image for the map and details. */
+.q-map { position:relative; border-radius:8px; overflow:hidden; }
+.q-map img { display:block; width:100%; height:auto; }
+.q-map a { position:absolute; border-radius:3px; }
+.q-map a:hover, .q-map a:focus-visible { box-shadow:inset 0 0 0 2px #20eded; background:#20eded18; }
+.q-zoom { display:block; max-width:100%; border-radius:6px; background-image:url("quant-window.png"); background-repeat:no-repeat; }
+.q-row { display:grid; grid-template-columns: minmax(0, 215px) minmax(0,1fr); align-items:center; gap:1rem; padding:.85rem 0; border-bottom:1px solid var(--md-default-fg-color--lightest); scroll-margin-top:5rem; }
+.q-row:target { box-shadow:inset 3px 0 #db3440; padding-left:.55rem; }
+.md-typeset .q-row p { margin:0; }
+.md-typeset .q-row p + p { margin-top:.25rem; }
+.md-typeset .q-row p:first-child { font-size:.93rem; }
+@media(max-width: 42em) {
+  .q-row { grid-template-columns:1fr; gap:.55rem; }
+  .q-map { overflow:auto; }
+}
+
+
+/* The current Quick Start section links belong to the QA403 walkthrough. */
+body:has([id="1-connect-the-qa403"]):has(input[id="__tabbed_1_2"]:checked) .md-nav--secondary {
+  display: none;
+}
