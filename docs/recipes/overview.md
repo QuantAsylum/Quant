@@ -1,0 +1,23 @@
+# Recipes
+
+Choose a measurement to follow from wiring through interpretation. Each recipe includes a result you can compare with your own.
+
+## [Measure an RC low-pass filter](rc-low-pass.md)
+
+[![Circuit for measuring a 3.3 kΩ and 33 nF low-pass filter](assets/rc-circuit.svg)](rc-low-pass.md)
+
+Use a QA403 and two passive components to find the −3 dB corner, check the phase and see why a one-sample timing correction matters.
+
+[Start the recipe →](rc-low-pass.md)
+
+## [Measure a digital effects processor’s EQ](digital-eq.md)
+
+What does a gain setting of **12** mean? Use **Amp Chirp Mono** at 192 kHz to measure the 1.6 kHz band, compare it with a flat setting and check processor latency.
+
+[Start the EQ recipe →](digital-eq.md)
+
+## [Find the input overload point](input-overload.md)
+
+Sweep a 1 kHz tone from −30 to +5 dBV, locate the THD knee with a cursor and refine the clipping estimate with a second sweep.
+
+[Start the overload recipe →](input-overload.md)

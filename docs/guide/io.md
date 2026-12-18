@@ -4,7 +4,7 @@
 
 Open **I/O Control** to choose how Quant sets the input range and how the analyzer connects to your device. The toolbar shows the current full-scale input (FSI) and ranging strategy.
 
-![QA403 I/O Control with Opt THD and balanced input and output selected](../assets/flyouts/io.png)
+![QA403 I/O Control with Opt THD and unbalanced input and output selected](../assets/flyouts/io.png)
 
 ## Auto
 

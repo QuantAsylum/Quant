@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 194" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#edf6ff">
+<rect width="780" height="194" rx="10" fill="#111b29"/>
+<text x="105" y="34">Analyzer outputs</text><text x="675" y="34">Analyzer inputs</text>
+<rect x="270" y="50" width="240" height="48" rx="7" fill="#264761"/>
+
+<text x="105" y="80">Left out</text><text x="675" y="80">Left in</text><path stroke="#42e2da" stroke-width="3" d="M165 74H270 M510 74H614l-10 -7m10 7l-10 7" fill="none"/><text x="390" y="80" fill="#42e2da">Device under test</text><text x="105" y="153">Right out</text><text x="675" y="153">Right in</text><path stroke="#ffbf62" stroke-width="3" d="M165 147H614l-10 -7m10 7l-10 7" fill="none"/><text x="390" y="137" fill="#ffbf62">Direct loopback</text></svg>

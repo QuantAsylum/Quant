@@ -10,7 +10,7 @@ The tall cyan peak at **1 kHz** is the fundamental. Read its voltage against the
 
 ## Compare distortion with noise
 
-The **THD** tile reads −96.01 dB. **THD+N** reads −80.23 dB, about 16 dB higher. The second measurement includes noise as well as distortion.
+The **THD** tile reads −104.15 dB. **THD+N** reads −86.12 dB, about 18 dB higher. The second measurement includes noise as well as distortion.
 
 Use [Harmonic Levels](harmonics.md) to identify dominant harmonics. To compare noise floors across captures, keep the buffer size, window, sample rate and [averaging](average.md) consistent.
 

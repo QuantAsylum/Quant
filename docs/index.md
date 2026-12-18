@@ -141,7 +141,7 @@ Each flyout shows a summary even when closed. Select its name or arrow to change
 
 **I/O Control**
 
-**FSI** is the full-scale input range. Here, the range is **0 dBV** and autoranging is set to **Opt THD**. Choose **Opt THD+N** to account for noise as well as distortion. Selecting a fixed range under **Manual** turns autoranging off. The flyout also controls input and output connections.
+**FSI** is the full-scale input range. Here, the range is **0 dBV** and autoranging is set to **Opt THD**. Choose **Opt THD+N** to account for noise as well as distortion. Selecting a fixed range under **Manual** turns autoranging off. For this QA403 loopback, **Input** and **Output** are both set to **Unbalanced**.
 
 [Choose the input range →](guide/io.md)
 
@@ -182,7 +182,7 @@ The example uses a **1 kHz sine wave at −30 dBV**. Open the flyout to choose s
 
 **Status**
 
-Read the active buffer size, input range, input and output paths, acquisition mode, sample rates and FFT window here. In this example, both paths use the balanced analyzer connections at 48 kHz.
+Read the active buffer size, input range, input and output paths, acquisition mode, sample rates and FFT window here. In this example, both paths use unbalanced analyzer connections at 48 kHz.
 
 [Check the active configuration →](guide/sidebar-status.md)
 
@@ -219,7 +219,7 @@ This is where you find the sources available to your graphs. **QA403_1** identif
 
 <span class="q-zoom" aria-hidden="true" style="width:640px;aspect-ratio:530/81;background-size:362.2641509433962% auto;background-position:23.81294964028777% 7.907907907907908%"></span>
 
-Tiles put numerical results above a graph. Here, **FSI** and **Buffer Size** describe the setup. **L RMS (Time)** reports the measured left-channel voltage in [dBV](measurements/dbv.md). The source label below the value identifies the signal being measured.
+Tiles put numerical results above a graph. Here, **FSI** and **Buffer Size** describe the setup. **L RMS (Time)** reads −30.00 [dBV](measurements/dbv.md), matching the generator level. The source label below the value identifies the signal being measured.
 
 [Add a reading to a graph →](guide/tiles.md)
 
@@ -244,7 +244,7 @@ Read voltage vertically and time horizontally. The example spans 10 ms and shows
 
 **Harmonic Levels · upper right**
 
-The first bar is the fundamental. The remaining bars show harmonics relative to it in dBc. The second harmonic is 102.3 dB below the fundamental.
+The first bar is the fundamental. The remaining bars show harmonics relative to it in dBc. The third harmonic is 113.8 dB below the fundamental.
 
 [Compare harmonics with the fundamental →](guide/harmonics.md)
 
@@ -264,7 +264,7 @@ Read frequency from left to right. The tall peak at 1 kHz is the test tone. The 
 </div>
 </div>
 
-[Work with a graph →](guide/graphs.md)
+[Explore the graph controls](guide/graphs.md) or learn about [visualizers](guide/visualizers.md) and [transfer functions](guide/transfer.md).
 
 Use **FRZ** at the lower left of a graph to freeze its display while you inspect a result.
 

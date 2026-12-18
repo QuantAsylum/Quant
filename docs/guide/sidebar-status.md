@@ -8,7 +8,7 @@ The green **Status** panel at the top of the sidebar summarizes the current setu
 | --- | --- | --- |
 | BUFFER | 64k | Samples in the buffer |
 | FSI | 0 dBV / Opt THD | Input range and autoranging strategy |
-| INPUT / OUTPUT | ANALYZER (BAL) | Balanced analyzer connections |
+| INPUT / OUTPUT | ANALYZER (UNBAL) | Unbalanced analyzer connections |
 | MODE | Bursted | Acquisition mode used for this setup |
 | SR | 48k OUT / 48k IN | Output and input sample rates in samples per second |
 | WINDOW | HFT144D | Window used for spectral analysis |

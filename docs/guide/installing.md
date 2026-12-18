@@ -14,6 +14,8 @@ If your analyzer is unavailable because your account lacks USB device access, op
 
 Check the device in **Trace Pool**, then compare the **Input** and **Output** entries in the [Status panel](sidebar-status.md) with the hardware you intend to use.
 
+For startup language, logging and window size, see [Command-Line Options](command-line.md).
+
 ## Before the first measurement
 
 Confirm the [generator](generators.md) level, [input range](io.md) and output path. **Ready** with **Idle** in the [status bar](status.md) means the app is available and waiting for acquisition.

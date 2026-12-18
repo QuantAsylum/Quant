@@ -27,8 +27,10 @@ nav:
   - Getting started:
       - Quick Start: quick-start.md
       - Installation checks: guide/installing.md
+      - Command-Line Options: guide/command-line.md
   - Menu and toolbar:
       - Main menu: guide/menu.md
+      - Keyboard Shortcuts: guide/keyboard-shortcuts.md
       - Run Automated Tests: guide/tests.md
       - Quick Setup: guide/quick.md
       - Run and stop: guide/run.md
@@ -43,18 +45,60 @@ nav:
       - Graph Layout: guide/layout.md
       - Trace Pool: guide/pool.md
   - Graphs and readings:
+      - Graphs: guide/graphs.md
       - Measurement tiles: guide/tiles.md
-      - Graph controls: guide/graphs.md
-      - Time Domain: guide/time.md
-      - Harmonic Levels: guide/harmonics.md
-      - Spectrum: guide/spectrum.md
+      - Time Domain (TD): guide/time.md
+      - Frequency Domain (FD): guide/spectrum.md
+      - Transfer Function: guide/transfer.md
+      - Visualizers:
+          - Overview: guide/visualizers.md
+          - THD Bargraph: guide/harmonics.md
+      - Result Series: guide/results.md
   - System status:
       - Status bar: guide/status.md
   - Measurements:
       - Reading dBV: measurements/dbv.md
       - Setting a dBr reference: measurements/dbr.md
+  - Automated Tests:
+      - Overview: automated-tests/overview.md
+      - Amp:
+          - Overview: automated-tests/amp/overview.md
+          - Test directory: automated-tests/amp/tests.md
+          - Frequency Response: automated-tests/amp/frequency-response.md
+          - Gain and Distortion versus Amplitude: automated-tests/amp/gain-distortion.md
+      - Dac:
+          - Overview: automated-tests/dac/overview.md
+          - Test directory: automated-tests/dac/tests.md
+          - Frequency Response: automated-tests/dac/frequency-response.md
+      - Misc:
+          - Overview: automated-tests/misc/overview.md
+          - Test directory: automated-tests/misc/tests.md
+          - Path Delay: automated-tests/misc/path-delay.md
+          - RT60 and ETC: automated-tests/misc/rt60-etc.md
+          - Compressor: automated-tests/misc/compressor.md
+      - Pwr:
+          - Overview: automated-tests/pwr/overview.md
+          - Test directory: automated-tests/pwr/tests.md
+          - Power Frequency Response: automated-tests/pwr/frequency-response.md
+          - Power THD vs Frequency: automated-tests/pwr/thd-frequency.md
+      - Spkr:
+          - Overview: automated-tests/spkr/overview.md
+          - Test directory: automated-tests/spkr/tests.md
+      - Debug:
+          - Overview: automated-tests/debug/overview.md
+          - Test directory: automated-tests/debug/tests.md
+          - Input Range THD/THD+N vs Level: automated-tests/debug/range-distortion.md
+          - Input Dynamic Range vs FSI: automated-tests/debug/dynamic-range.md
   - Theory of Operation:
+      - Direct and acoustic measurements: theory/direct-and-acoustic.md
       - Autoranging: theory/autoranging.md
+      - Phase and delay: theory/phase-and-delay.md
+      - Impulse response and windowing: theory/impulse-response.md
+  - Recipes:
+      - Overview: recipes/overview.md
+      - RC low-pass filter: recipes/rc-low-pass.md
+      - Digital processor EQ: recipes/digital-eq.md
+      - Input overload point: recipes/input-overload.md
 markdown_extensions:
   - admonition
   - pymdownx.details

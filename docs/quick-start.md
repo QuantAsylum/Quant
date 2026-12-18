@@ -1,6 +1,6 @@
 # Quick Start
 
-Choose your analyzer and wiring to make your first loopback measurement.
+Choose your analyzer and wiring to make your first loopback measurement. This is a [direct electrical measurement](theory/direct-and-acoustic.md).
 
 === "QA403"
 
@@ -70,7 +70,7 @@ Choose your analyzer and wiring to make your first loopback measurement.
     - **The level is about 6 dB off.** Compare the wiring with the selected output mode. Balanced voltage is measured across both legs. A single leg carries half that voltage.
     - **A tile stays at 0 dBV.** Check its name. **FSI** reports the selected range. **RMS (Time)** reports the measured voltage.
 
-    Next, explore the [Quant window](index.md#app-overview) or learn how to [convert dBV to volts](measurements/dbv.md).
+    Next, [measure an RC low-pass filter](recipes/rc-low-pass.md), explore the [Quant window](index.md#app-overview) or learn how to [convert dBV to volts](measurements/dbv.md).
 
 === "QA404"
 

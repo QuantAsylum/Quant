@@ -4,6 +4,8 @@
 
 Open the lightning bolt when you know what you want to measure but need a starting layout and signal configuration.
 
+Measuring a device output or recording through a microphone? [Compare direct and acoustic measurements](../theory/direct-and-acoustic.md) before choosing a setup.
+
 ## Set up a measurement
 
 1. Save your current workspace from the [main menu](menu.md) if you want to return to it.

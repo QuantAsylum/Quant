@@ -10,9 +10,9 @@ Select **+** in the upper right of the graph where you want the reading. Choose 
 | --- | --- | --- |
 | FSI | 0 dBV | The selected input range |
 | Buffer Size | 64k | The capture buffer size |
-| L RMS (Time) | −36.01 dBV | About 15.8 mV RMS on the left input |
+| L RMS (Time) | −30.00 dBV | About 31.6 mV RMS on the left input |
 
-The input level is roughly 36 dB below full scale. Use the source label under the reading to check which trace supplies the value.
+The input level is 30 dB below full scale. Use the source label under the reading to check which trace supplies the value.
 
 ## Make room for the plot
 

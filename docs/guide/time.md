@@ -10,9 +10,9 @@ The visible interval runs from 0.300 s to 0.310 s. Ten cycles fit in 0.010 s, so
 
 ## Compare peak and RMS voltage
 
-The sine wave reaches about +22 mV and −22 mV. Its peak-to-peak voltage is about 44 mV. For a clean sine wave, divide the peak voltage by √2 to estimate the RMS voltage, about 15.6 mV.
+The sine wave reaches about +44.7 mV and −44.7 mV. Its peak-to-peak voltage is about 89.4 mV. For a clean sine wave, divide the peak voltage by √2 to estimate the RMS voltage, about 31.6 mV.
 
-That is close to the **L RMS (Time)** tile's −36.01 dBV. For other waveform shapes, use the measured RMS reading instead of the sine-wave conversion.
+That is close to the **L RMS (Time)** tile's −30.00 dBV. For other waveform shapes, use the measured RMS reading instead of the sine-wave conversion.
 
 ---
 

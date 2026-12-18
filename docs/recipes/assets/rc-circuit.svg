@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#172c43">
+<rect width="800" height="260" rx="14" fill="#f5f8fc"/>
+<g fill="none" stroke="#172c43" stroke-width="3.5" stroke-linejoin="round">
+<path d="M70 104H260l10 -14 20 28 20 -28 20 28 20 -28 20 28 10 -14H723M510 104V151M476 151H544M476 164H544M510 164V205H70M510 205H723M510 205V220M490 220H530M497 228H523M504 236H516"/>
+<path stroke="#096ab6" d="M178 104V57"/><path stroke="#ac391f" d="M640 104V57"/>
+</g>
+<circle cx="178" cy="104" r="6" fill="#096ab6"/><circle cx="640" cy="104" r="6" fill="#ac391f"/><circle cx="510" cy="104" r="5"/>
+<text x="178" y="40" fill="#096ab6">R+ IN · reference</text><text x="640" y="40" fill="#ac391f">L+ IN · response</text>
+<text x="82" y="88">L+ OUT</text><text x="320" y="68">3.3 kΩ</text><text x="595" y="164">33 nF</text><text x="166" y="235">Common ground</text>
+</svg>
