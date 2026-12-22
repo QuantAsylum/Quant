@@ -1,5 +1,7 @@
 # Installation checks
 
+Need to install Quant? [Choose a release and follow the steps for your operating system](../index.md#installing).
+
 Once Quant opens, use these checks to confirm which device and signal paths are available.
 
 ## Windows
@@ -22,4 +24,4 @@ Confirm the [generator](generators.md) level, [input range](io.md) and output pa
 
 ---
 
-[← Back to Installation checks on the home page](../index.md#installing)
+[← Back to Installing](../index.md#installing)

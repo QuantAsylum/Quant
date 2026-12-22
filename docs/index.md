@@ -2,23 +2,30 @@
 
 ## Installing
 
+Open [Quant Releases on GitHub](https://github.com/QuantAsylum/Quant/releases) to see all published versions, including pre-releases.
+
+1. Check the release dates to find the newest build. **Pre-release** marks a preview such as an alpha. If you prefer a stable build, look for **Latest**. If all releases are previews, a stable build isn't available yet.
+2. Read the release notes, then expand **Assets** if the files are hidden. Skip the **Source code** archives.
+3. Choose your operating system below to find the right download.
+
 === "Windows"
 
-    **Quant for Windows** · Installer link pending
-
-    After installation, open Quant and check **Trace Pool** for your analyzer. In the example below, the connected device appears as **QA403_1**.
+    On **64-bit Windows (x64)**, download the file ending in `-win-x64-Setup.exe`. Run the installer and follow the prompts. Open Quant and look for your analyzer in **Trace Pool**.
 
 === "Linux"
 
-    **Quant for Linux** · Package link pending
+    Choose the package for your **64-bit Intel or AMD** system. Open a terminal in the download folder and replace `FILENAME` with the downloaded file's full name, including the extension.
 
-    If your account needs USB access, open **☰ → Help → Linux Script to Add or Remove Devices**. Quant copies the device access script to the clipboard for review.
+    | Distribution | Download | Install |
+    | --- | --- | --- |
+    | Ubuntu or Debian | `_amd64.deb` | `sudo apt install ./FILENAME` |
+    | Fedora | `.x86_64.rpm` | `sudo dnf install ./FILENAME` |
+
+    Open Quant. If your analyzer is missing from **Trace Pool**, see [Linux USB access](guide/installing.md#linux).
 
 === "macOS"
 
-    **Quant for macOS** · Download link pending
-
-    After opening Quant, check **Trace Pool** for your analyzer. Compare the input and output shown under **Status** with the connections you intend to use.
+    On a **Mac with Apple silicon**, download the file ending in `-osx-arm64.dmg`. Open the disk image, drag **Quant** to **Applications**, then launch it from there. Look for your analyzer in **Trace Pool**.
 
 [Check your installation →](guide/installing.md)
 
