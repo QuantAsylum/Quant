@@ -96,6 +96,7 @@ nav:
       - Impulse response and windowing: theory/impulse-response.md
   - Recipes:
       - Overview: recipes/overview.md
+      - Low Cost Hardware: recipes/low-cost-hardware.md
       - RC low-pass filter: recipes/rc-low-pass.md
       - Digital processor EQ: recipes/digital-eq.md
       - Input overload point: recipes/input-overload.md

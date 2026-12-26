@@ -1,6 +1,10 @@
 # Recipes
 
-Choose a measurement to follow from wiring through interpretation. Each recipe includes a result you can compare with your own.
+Explore a low-cost computer for Quant or choose a measurement to follow from wiring through interpretation.
+
+## [Low Cost Hardware](low-cost-hardware.md)
+
+Run Quant on a fanless **2 GB Raspberry Pi 5** with **64-bit Raspberry Pi OS (Trixie)**. Connect a QA403 directly over USB, make a loopback measurement and check memory use, temperature and USB voltage.
 
 ## [Measure an RC low-pass filter](rc-low-pass.md)
 
