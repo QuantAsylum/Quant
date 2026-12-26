@@ -18,7 +18,7 @@ dpkg --print-architecture
 
 On our Pi, the first command returned `VERSION_CODENAME=trixie` and the second returned `arm64`.
 
-**Plan your USB connections.** The [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) has four USB ports (two USB 3.0 and two USB 2.0). Use one for the QA403 and one for the device under test (DUT). The touchscreen uses a third USB port for touch input. That leaves one port free for a wireless keyboard receiver or another accessory.
+**Plan your USB connections.** The [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) has four USB ports (two USB 3.0 and two USB 2.0). Use one for the QA403 and one for the device under test (DUT). An optional touchscreen uses a third USB port for touch input. That leaves one port free for a wireless keyboard receiver or another accessory.
 
 **Choose the power supply carefully.** We recommend the Raspberry Pi 27 W USB-C supply. When the Pi 5 detects a 5 V, 5 A supply, its USB ports can share **1.6 A**. With a 3 A supply the default limit is **600 mA** across all ports. The QA403 alone drew **879 mA** in the example below. Allow for other USB devices too. See [Raspberry Pi power requirements](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-supply).
 
