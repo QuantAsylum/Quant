@@ -18,6 +18,8 @@ dpkg --print-architecture
 
 On our Pi, the first command returned `VERSION_CODENAME=trixie` and the second returned `arm64`.
 
+**Plan your USB connections.** The [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) has four USB ports (two USB 3.0 and two USB 2.0). Use one for the QA403 and one for the device under test (DUT). The touchscreen uses a third USB port for touch input. That leaves one port free for a wireless keyboard receiver or another accessory.
+
 **Choose the power supply carefully.** We recommend the Raspberry Pi 27 W USB-C supply. When the Pi 5 detects a 5 V, 5 A supply, its USB ports can share **1.6 A**. With a 3 A supply the default limit is **600 mA** across all ports. The QA403 alone drew **879 mA** in the example below. Allow for other USB devices too. See [Raspberry Pi power requirements](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-supply).
 
 **Using a powered USB hub?** Connect the hub to its own power supply and plug the QA403 into the hub. The hub supplies the analyzer's current, so that load doesn't count against the Pi's shared USB power budget. The Pi's USB current limit applies only to power drawn from its own ports. Check that the hub can supply enough current on the analyzer's port and across all connected devices. A USB hub without its own external power supply draws power from the Pi and therefore remains subject to the Pi’s USB current limits.
@@ -85,3 +87,18 @@ The four holes on the left of the drawing attach the plate to the display. The f
 The desktop showed **71 °C** during the continuous run. According to [Raspberry Pi's thermal guidance](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#frequency-management-and-thermal-control), the CPU progressively slows between **80 °C and 85 °C**. At **85 °C**, both the CPU and GPU slow down.
 
 Run your usual test sequence with the monitor on and the Pi in its final position. Watch the temperature until it settles. If it approaches **80 °C**, improve airflow or add a fan.
+
+## 6. Use Quant with a touchscreen
+
+When Raspberry Pi OS Trixie detects a touchscreen, it offers an on-screen keyboard. On a test bench, you can use it for occasional text entry without keeping a physical keyboard beside the analyzer.
+
+Try renaming a graph in Quant.
+
+1. Tap the gear on the **Time Domain** graph, then tap the **Graph Title** field.
+2. If the keyboard is hidden, tap the **keyboard icon** in the Pi desktop panel. In this setup it’s at the upper right, between the clock and the temperature widget.
+3. Enter the new title. Tap **123** to include numbers, such as a test station ID.
+4. Tap the keyboard icon again to hide the keyboard and reveal the controls at the bottom of the dialog. Tap **Apply**.
+
+[![Quant’s Graph Title field above the Trixie on-screen keyboard, with the blue keyboard icon beside the clock at the upper right](assets/pi5-touchscreen.png)](assets/pi5-touchscreen.png)
+
+The keyboard covers the lower third of this display. For fields near the bottom of a dialog, select the field before opening the keyboard.
